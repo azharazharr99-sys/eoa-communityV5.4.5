@@ -57,3 +57,4 @@ body.low-fx::before{animation:none;opacity:.5}
 @media(max-width:760px){.tiles{grid-template-columns:repeat(2,1fr)}.tiles .tile:last-child{grid-column:1/-1}.flow div{min-width:45%}}
 .judge{display:flex;gap:18px;align-items:center;padding:6px 0}.judge h4{margin:4px 0;font:700 18px var(--display)}.judge p{margin:0;font-size:12px;color:var(--muted)}.judge small{font-size:10px;letter-spacing:2px;color:#b7a1ff}
 .notice.ok{background:rgba(74,222,128,.1);border-color:rgba(74,222,128,.35);color:#8ff0b0}
+#page-register .panel,#page-court .panel,#page-quiz .panel,#page-cert .panel{opacity:1!important;transform:none!important}
